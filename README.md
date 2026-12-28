@@ -1,16 +1,24 @@
-## Hi there 👋
+# Triniti Baldwin · Blockchain Morpheus
 
-<!--
-**BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build blockchain applications, from Solidity contracts and Rust programs to the interfaces people use to claim assets, review quotes and track payments. I’ve built and launched more than 20 smart contracts.
 
-Here are some ideas to get you started:
+## XBank · NFTs and payments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I minted **claimable NFTs on the XRP Ledger** that customers could claim, buy and sell. Separately, I developed XBK for transfers from the XRPL EVM Sidechain to the XRP Ledger through Axelar.
+
+For holder rewards, I built a worker that calculates each holder’s share, batches payouts and waits for transaction receipts. [Explore the design and contract portfolio](https://github.com/BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS/blob/limitless-lmt-dapp/PROJECTS.md).
+
+## Explore the code
+
+| Project | Where to start | What to look for |
+| --- | --- | --- |
+| [XDeX](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform) | [Trading screen](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform/blob/main/client/src/pages/XBankTrading.tsx) · [API routes](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform/blob/main/server/routes.ts) | How the interface handles quotes and tracks trade execution |
+| [Limitless DeFi](https://github.com/BLOCKCHAINMORPHEUS/limitlessdefi) | [Rust initialization handler](https://github.com/BLOCKCHAINMORPHEUS/limitlessdefi/commit/b9c557ce0de86f5d32412a6564055a5b3e1ade52) | Program initialization and account handling in Anchor |
+| [XBank RPC proxy](https://github.com/BLOCKCHAINMORPHEUS/xbank-proxy) | [Express server](https://github.com/BLOCKCHAINMORPHEUS/xbank-proxy/blob/limitless-lmt-dapp/server.js) | Forwarding JSON requests, timeouts and upstream errors |
+
+## Experience
+
+I contributed to frontend development and advised on sustainable yield strategies for **Olympus DAO** and **Wonderland TIME**. I also build RPC infrastructure and use AI tools to streamline routine development tasks.
+
+**Languages** · Solidity, Rust, TypeScript, JavaScript, Python, C++  
+**Application stack** · React, Node.js, Express, ethers.js, AWS Lambda
