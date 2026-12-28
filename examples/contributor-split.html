@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contributor payout preview</title>
+<style>
+body{background:#102837;color:#f6f8fc;font:17px/1.55 system-ui;margin:8vh auto;padding:0 6%;max-width:670px}
+small,output{color:#88ead5}h1{font-size:clamp(30px,6vw,44px);line-height:1.1}
+section{border-top:1px solid #527181;padding:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input{width:90%;max-width:160px;background:#213f51;border:1px solid #71909d;border-radius:6px;color:white;font:inherit;padding:6px}
+output{white-space:pre-line;font:600 20px/1.7 system-ui}p{color:#bfd2de}
+</style>
+<main><small>BLOCKCHAIN MORPHEUS / INTERACTIVE EXAMPLE</small>
+<h1>Contributor payout preview</h1>
+<p>Split a publication’s revenue between two contributors. Change the total or the author’s share to see both payouts.</p>
+<section><label for="pool">Revenue in credits</label><input id="pool" type="number" value="125" min="0" max="1000000" step=".01">
+<label for="share">Author share (%)</label><input id="share" type="number" value="70" min="0" max="100" step="1"></section>
+<section><strong>Distribution</strong><output id="result" aria-live="polite"></output></section>
+<p>Amounts use whole hundredths of a credit. The author’s portion rounds down and the editor receives the balance. This offline example uses fictional credits and never connects to a wallet.</p></main>
+<script>
+function split(units, percent) {
+  const author = Math.floor(units * percent / 100);
+  return [author, units - author];
+}
+const pool = document.getElementById('pool');
+const share = document.getElementById('share');
+const result = document.getElementById('result');
+function render() {
+  if (!pool.value || !share.value || !pool.validity.valid || !share.validity.valid) {
+    result.textContent = 'Enter 0–1,000,000 credits (up to two decimals) and a whole percentage from 0 to 100.';
+    return;
+  }
+  const [a,b] = split(Math.round(pool.valueAsNumber * 100), share.valueAsNumber);
+  result.textContent = 'Author   ' + (a/100).toFixed(2) + '\nEditor    ' + (b/100).toFixed(2);
+}
+document.addEventListener('input', render);
+render();
+</script></html>
