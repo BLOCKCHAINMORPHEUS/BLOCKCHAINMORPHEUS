@@ -1,6 +1,8 @@
-# Triniti Baldwin · Blockchain Morpheus
+# Triniti Baldwin · Prometheus Labs
 
-I build blockchain applications, from Solidity contracts and Rust programs to the interfaces people use to claim assets, review quotes and track payments. I’ve built and launched more than 20 smart contracts.
+**Founder & Principal Blockchain Engineer** · [Engineering portfolio](https://github.com/BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS/blob/limitless-lmt-dapp/PROJECTS.md)
+
+I founded **Prometheus Labs** in 2022. I build blockchain applications, RPC infrastructure and AI tools for teams that need to automate repetitive work. My independent development work began in 2017, and I’ve built and launched more than 20 smart contracts.
 
 ## [XDeX Terminal](https://xdexterminal.com/) · Multichain decentralized exchange
 
