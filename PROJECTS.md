@@ -1,0 +1,41 @@
+# Selected projects
+
+[Profile](https://github.com/BLOCKCHAINMORPHEUS) / Project notes
+
+## XBank
+
+### Claimable NFTs · XRP Ledger
+
+I minted NFTs that customers could claim, buy and sell. The NFT represents a distinct asset. XBK is a separate fungible token. The ERC-20 logic below belongs to XBK.
+
+### XBK · Solidity
+
+I developed XBK for transfers from the XRPL EVM Sidechain to the XRP Ledger through Axelar. The Solidity implementation handles transfers, allowances, fee allocation and two pricing phases. The minimum-output checks let a buyer or seller set a floor on what they will accept.
+
+### Holder payouts · JavaScript
+
+```mermaid
+flowchart LR
+  A[Goldsky holder balances] --> B[Lambda worker]
+  C[Pending reward pool] --> B
+  B --> D[Calculate proportional shares]
+  D --> E[Submit batches with ethers.js]
+  E --> F[Wait for receipts]
+```
+
+The worker reads balances in pages, then allocates the available reward pool in proportion to eligible balances. For example, a holder with 3% of the eligible balance receives 3% of the pool before rounding. A receipt lets the worker track the outcome of each batch.
+
+**Public code** · [RPC forwarding](https://github.com/BLOCKCHAINMORPHEUS/xbank-proxy) and [XDeX trading UI](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform/blob/main/client/src/pages/XBankTrading.tsx). These samples cover the application layer. This page does not publish the minting service, bridge configuration or payout credentials.
+
+## Limitless DeFi · Solana and Rust
+
+I started Limitless in 2023. My staking work covers deposits, bonded claims, withdrawals and restaking. I wrote an integration test to check the balance after fees and the seven-day vault lock. The [public repository](https://github.com/BLOCKCHAINMORPHEUS/limitlessdefi) contains a subset of the program.
+
+## Frontend and protocol consulting
+
+| Protocol | Engagement | Contribution |
+| --- | --- | --- |
+| Olympus DAO | Jan–Jun 2021 | Frontend development and yield sustainability consulting |
+| Wonderland TIME | Aug 2021–Feb 2022 | UI development and evaluation of yield strategies |
+
+The [Wonderland fork](https://github.com/BLOCKCHAINMORPHEUS/wonderland-frontend) provides context for the application. Its upstream commit history includes work by many contributors.
