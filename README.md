@@ -2,6 +2,10 @@
 
 I build blockchain applications, from Solidity contracts and Rust programs to the interfaces people use to claim assets, review quotes and track payments. I’ve built and launched more than 20 smart contracts.
 
+## [XDeX Terminal](https://xdexterminal.com/) · Multichain decentralized exchange
+
+I built the full exchange, from the frontend and backend APIs to the smart contracts and multichain integrations. I used Lovable to build the UI. [Explore the XRP and XBank trading code](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform#code-tour).
+
 ## XBank · NFTs and payments
 
 I minted **claimable NFTs on the XRP Ledger** that customers could claim, buy and sell. Separately, I developed XBK for transfers from the XRPL EVM Sidechain to the XRP Ledger through Axelar.
