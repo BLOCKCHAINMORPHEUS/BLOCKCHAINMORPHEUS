@@ -2,6 +2,12 @@
 
 [Profile](https://github.com/BLOCKCHAINMORPHEUS) / Project notes
 
+## [XDeX Terminal](https://xdexterminal.com/) · Full-stack development
+
+I built the exchange across four layers: the trading interface, backend APIs, smart contracts and multichain integrations. I used Lovable for the UI.
+
+The public [XDeX code tour](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform#code-tour) covers the XRPL EVM portion. In the [React trading screen](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform/blob/main/client/src/pages/XBankTrading.tsx), a trader can request a buy or sell quote before submitting a transaction. The [server routes](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform/blob/main/server/routes.ts) expose price, holder and liquidity pool data.
+
 ## XBank
 
 ### Claimable NFTs · XRP Ledger
