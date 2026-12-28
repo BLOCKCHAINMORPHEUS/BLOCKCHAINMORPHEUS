@@ -1,6 +1,14 @@
-# Selected projects
+# Prometheus Labs · Founder portfolio
 
-[Profile](https://github.com/BLOCKCHAINMORPHEUS) / Project notes
+[Profile](https://github.com/BLOCKCHAINMORPHEUS) / Triniti Baldwin · Founder since 2022
+
+These projects span my independent development, product builds and consulting work. Start with the part of the system you want to evaluate.
+
+| Engineering question | Example |
+| --- | --- |
+| How does a trader go from a quote to a submitted swap? | [XDeX trading interface](https://github.com/BLOCKCHAINMORPHEUS/xdex-trading-platform/blob/main/client/src/pages/XBankTrading.tsx) |
+| How can contributors split a payment without losing rounding differences? | [Offline revenue split example](examples/contributor-split.html) |
+| How does a backend relay a blockchain request? | [XBank RPC service](https://github.com/BLOCKCHAINMORPHEUS/xbank-proxy) |
 
 ## [XDeX Terminal](https://xdexterminal.com/) · Full-stack development
 
