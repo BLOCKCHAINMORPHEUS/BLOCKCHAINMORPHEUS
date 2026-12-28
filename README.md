@@ -8,6 +8,10 @@ I minted **claimable NFTs on the XRP Ledger** that customers could claim, buy an
 
 For holder rewards, I built a worker that calculates each holder’s share, batches payouts and waits for transaction receipts. [Explore the design and contract portfolio](https://github.com/BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS/blob/limitless-lmt-dapp/PROJECTS.md).
 
+### Try a contributor split
+
+[Open the standalone HTML example](examples/contributor-split.html) and choose **Download raw file**, then open the saved file in a browser. Change the revenue or author percentage to see the editor’s share adjust. This illustrative demo works offline with fictional credits.
+
 ## Explore the code
 
 | Project | Where to start | What to look for |
